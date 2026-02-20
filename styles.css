@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f8f8f8;
+  color: #222;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
+  padding-bottom: 100px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 10%;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 400;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.section {
+  padding: 80px 10%;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 60px;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+.categoria {
+  margin-bottom: 80px;
+}
+
+.categoria h3 {
+  margin-bottom: 30px;
+  font-size: 1.4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.dark .card {
+  background: #1c1c1c;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h4 {
+  padding: 15px;
+  font-size: 1rem;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.contact {
+  padding: 80px 10%;
+  text-align: center;
+  background: #f1f1f1;
+}
+
+.contact-buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  margin: 10px;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.diseno-btn {
+  background: #0057ff;
+}
+
+.foto-btn {
+  background: #ff0066;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  opacity: 0.85;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+}
